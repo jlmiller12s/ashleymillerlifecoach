@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="{{robots}}">
+  <title>The Next Chapter Edit | No. {{number}} — Ashley Miller</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:title" content="The Next Chapter Edit | No. {{number}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:image" content="{{cover}}">
+  <link rel="icon" href="/assets/ashley-monogram.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/next-chapter-edit.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead"><a href="/" aria-label="Ashley Miller home">Ashley Miller<span>Faith · Life · Becoming</span></a><span class="issue">The Next Chapter Edit <i>No. {{number}}</i></span></header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy"><p class="eyebrow">A woman’s guide to becoming</p><h1 id="headline">{{headline}} <em>{{headlineAccent}}</em></h1><p class="intro">{{description}}</p><a class="button" href="#your-copy">Get My Complimentary Copy <span aria-hidden="true">↗</span></a><p class="small-note">A little perspective. A faithful next step. Yours, complimentary.</p></div>
+      <div class="cover-stage"><span class="edition-mark">THE EDIT / {{number}}</span><img src="{{cover}}" width="810" height="1013" alt="{{coverAlt}}" fetchpriority="high"><span class="cover-caption">For the life you’re building.</span></div>
+    </section>
+    <section class="inside" aria-labelledby="inside-title"><div class="section-heading"><p class="eyebrow">Inside this edition</p><h2 id="inside-title">Room to reflect.<br><em>Permission to begin.</em></h2></div><ul>{{included}}</ul></section>
+    <section class="signup" id="your-copy" aria-labelledby="signup-title"><div class="signup-copy"><p class="eyebrow">Your next chapter starts here</p><h2 id="signup-title">Something beautiful<br>can still <em>begin.</em></h2><p>You don’t have to have it all figured out to take the next step. Start with a little space, your journal, your Bible, and this edition.</p><p class="signature">With purpose,<br><span>Ashley Miller</span></p></div><div class="signup-card"><p class="eyebrow">The Next Chapter Edit | No. {{number}}</p><h3>Your complimentary copy.</h3>{{form}}<p class="subscription">Subscribe to receive your complimentary edition, biblical encouragement, practical coaching resources and future publications from Ashley Miller. Unsubscribe anytime.</p><a class="privacy" href="/privacy">Privacy policy</a></div></section>
+    <section class="closing" aria-label="Ashley’s encouragement"><p>Dream fiercely.<br><em>Execute faithfully.</em><br>Trust God fearlessly.</p><span>Ashley Miller</span></section>
+  </main>
+  <footer><a href="/">Ashley Miller</a><span>The Next Chapter Edit · No. {{number}}</span><a href="/privacy">Privacy</a></footer>
+</body>
+</html>

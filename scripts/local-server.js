@@ -5,7 +5,7 @@ const path = require('node:path');
 const localEnv = path.resolve(__dirname, '..', '.env.local');
 if (require('node:fs').existsSync(localEnv)) process.loadEnvFile(localEnv);
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', 'public');
 const port = Number(process.env.PORT || 3000);
 
 const mimeTypes = {
