@@ -16,7 +16,8 @@ function initMobileNav() {
   const hamburger = document.querySelector('.hamburger');
   const nav = document.querySelector('.nav');
 
-  if (!hamburger || !nav) return;
+  if (!hamburger || !nav || hamburger.dataset.navReady === 'true') return;
+  hamburger.dataset.navReady = 'true';
 
   hamburger.addEventListener('click', () => {
     const isExpanded = hamburger.getAttribute('aria-expanded') === 'true';

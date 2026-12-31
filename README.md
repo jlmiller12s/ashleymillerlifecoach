@@ -1,6 +1,42 @@
-# The Music Makeover
+# Ashley Miller Life Coach
 
-Static public site plus a Phase 1 custom booking/CRM backend for The Music Makeover.
+## Ashley, start here
+
+You can edit the site from GitHub in a browser. Sign in with the account that has write access. While the editing setup is in review, choose the **ashley/site-editing** branch. After the setup is merged, start future edits from **main**.
+
+**Change a headline or introduction** by opening one of the files below and selecting the pencil. Write the headline first, leave one empty line, then write the opening paragraph. The rest of the page stays in place.
+
+| Page | Opening text | Other text and links |
+| --- | --- | --- |
+| Home | [Home introduction](content/intros/home.txt) | [Home page](index.html) |
+| About | [About introduction](content/intros/about.txt) | [About page](about.html) |
+| 1:1 Coaching | [Coaching introduction](content/intros/coaching.txt) | [Coaching page](coaching.html) |
+| Book a Call | [Booking introduction](content/intros/book.txt) | [Booking page](book.html) |
+| Homeroom | [Homeroom introduction](content/intros/homeroom.txt) | [Homeroom page](homeroom.html) |
+| No Permission Slip | [Resources introduction](content/intros/no-permission-slip.txt) | [Resources page](no-permission-slip.html) |
+| Rooted Women | [Community introduction](content/intros/rooted-women.txt) | [Community page](rooted-women.html) |
+| Contact | [Contact introduction](content/intros/contact.txt) | [Contact page](contact.html) |
+
+**Add a page** in the [pages folder](pages). Choose **Add file → Create new file**, name it something like `workshops.md`, then follow the [example and instructions](pages/README.md). The site adds it to **Resources** and gives it the same menu, colors and footer as the other pages.
+
+**Change other wording** by opening the corresponding page file and searching for the words you see on the website. Keep the surrounding HTML tags and the `{{headline}}` and `{{intro}}` markers. The [newsletter](templates/newsletter.html) and [podcast](templates/podcast.js) have their own templates. The shared navigation lives in [build-visionary.js](scripts/build-visionary.js) and the shared footer comes from [index.html](index.html).
+
+### Save and review
+
+1. Select **Commit changes** and describe the edit. Choose a new branch so you can review it first.
+2. Open a pull request. While the setup is in review, choose **ashley/site-editing** as the base. Once it is merged, use **main**.
+3. Review **Files changed** and the checks. If a Vercel preview is available, open it and check the page on your phone. GitHub’s Markdown preview shows the words and formatting only.
+4. Merge when you're ready. Changes to the review branch stay separate from production. A merge into **main** can trigger a production deployment. Confirm the Vercel deployment succeeded and check the live page.
+5. To undo a merged change, open the merged pull request and choose **Revert** if available. Review and merge the reversal.
+
+This repository is public. Anyone can see files and old versions, including drafts. Keep client information, passwords, private notes and unreleased recordings out of GitHub.
+
+## Local website preview
+
+Use Node.js 24 or later. Run `npm ci`, then `npm run dev`. Open <http://127.0.0.1:3026>. Restart the preview after editing. This preview serves the generated site with email delivery disabled. Use `npm test` for automated checks and `npm run build` for the production build. Generated files in `public/` are replaced by the build.
+
+## Backend reference
+
 
 ## Sustainability Check-In
 
@@ -58,25 +94,6 @@ same-email attempts, session isolation, revocation/deletion, concurrent/idempote
 submissions, email failures, cookie/origin controls, and production admin checks.
 Concurrency tests use an isolated store, not a hosted load test. Validate the
 preview before production release; the ignored local `tmp/` harness never deploys.
-
-## Local Development
-
-```bash
-npm run dev
-```
-
-Open:
-
-- `http://localhost:3000/booking.html` - public service-lane inquiry form
-- `http://localhost:3000/admin-login.html` - admin login and create-admin screen
-- `http://localhost:3000/admin.html` - HoneyBook-inspired admin dashboard
-- `http://localhost:3000/client-portal.html` - client portal preview
-
-Run tests:
-
-```bash
-npm test
-```
 
 ## Phase 1 CRM Surface
 

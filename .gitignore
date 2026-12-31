@@ -7,5 +7,4 @@ tmp/
 .env*
 !.env.example
 public/
-
-.vercel
+/Vocal Visionary/

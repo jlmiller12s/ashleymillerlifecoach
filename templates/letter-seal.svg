@@ -1,0 +1,15 @@
+<svg class="seal" viewBox="0 0 130 130" aria-hidden="true">
+ <defs><path id="topPath" d="M 15 65 A 50 50 0 1 1 115 65"/><path id="bottomPath" d="M 9 65 A 56 56 0 1 0 121 65"/></defs>
+ <circle cx="65" cy="65" r="64" fill="#fffaf3"/>
+ <g fill="none" stroke="currentColor"><circle cx="65" cy="65" r="60" stroke-width=".9"/><circle cx="65" cy="65" r="43" stroke-width=".8"/></g>
+ <g font-family="Sen, sans-serif" font-size="9.3" font-weight="700" fill="currentColor" text-anchor="middle" letter-spacing="1.6">
+ <text><textPath href="#topPath" startOffset="50%">THE VISIONARY EDIT</textPath></text>
+ <text><textPath href="#bottomPath" startOffset="50%">ASHLEY MILLER</textPath></text>
+ </g>
+ <path fill="currentColor" d="M13 61q.7 5 4 5-3.5 1-4 5-.7-4-4-5 3-.2 4-5M117 61q.7 5 4 5-3.5 1-4 5-.7-4-4-5 3-.2 4-5"/>
+ <g stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M38 57 65 36 92 57V91H38ZM38 57l27 19 27-19M38 91l20-20m34 20L72 71"/>
+ <path d="M46 62V46H84V62L65 76Z" fill="#fffaf3"/>
+ </g>
+ <path fill="currentColor" d="M65 66C62 63 55 60 57 55q3-5 8 0 5-5 8 0C75 60 68 63 65 66Z"/>
+</svg>

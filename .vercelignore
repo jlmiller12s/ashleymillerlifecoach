@@ -8,4 +8,6 @@ test-results/
 playwright-report/
 screenshots/
 public/
-*.md
+/*.md
+
+Vocal Visionary/

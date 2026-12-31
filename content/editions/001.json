@@ -1,0 +1,42 @@
+{
+  "number": "001",
+  "headline": "So, life didn’t go according to plan.",
+  "headlineAccent": "Now what?",
+  "description": "A complimentary editorial guide for the woman navigating her next chapter with faith, clarity and intention.",
+  "cover": "/media/next-chapter-edit-001.webp",
+  "coverAlt": "The Next Chapter Edit No. 001 cover, featuring Ashley Miller",
+  "included": [
+    {
+      "count": "5",
+      "title": "Scriptures",
+      "description": "Biblical encouragement for the chapter you’re in."
+    },
+    {
+      "count": "5",
+      "title": "Practical Exercises",
+      "description": "Make space for clarity. Take your next faithful step."
+    },
+    {
+      "count": "1",
+      "title": "Personal Audit",
+      "description": "An honest conversation with yourself about what comes next."
+    }
+  ],
+  "deliveryReady": true,
+  "pdfFile": "next-chapter-edit-001.pdf",
+  "delivery": {
+    "subject": "Your next chapter starts here. ♡",
+    "beforeButton": [
+      "It's here!",
+      "Your complimentary copy of The Next Chapter Edit | No. 001 is ready.",
+      "I created this for the woman who finds herself somewhere between the life she planned and the life she's building.",
+      "Inside, you'll find five scriptures, five practical exercises and a personal audit to help you move forward with faith, clarity and intention."
+    ],
+    "afterButton": [
+      "And do me a favor. Don't let this become another pretty PDF collecting digital dust on your phone.",
+      "Grab your journal. Make some time for yourself. Invite God into the conversation. Do the work.",
+      "With purpose,\nAshley Miller",
+      "Dream fiercely.\nExecute faithfully.\nTrust God fearlessly."
+    ]
+  }
+}

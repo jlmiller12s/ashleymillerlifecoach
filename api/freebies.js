@@ -43,7 +43,7 @@ function makeHandler(deps = {}) {
         return reply(400, "Invalid request");
       if (body.action === "confirm") {
         await (deps.confirm || service.confirm)(body.token, env);
-        return reply(200, "Your worksheet is on its way. Check your inbox!");
+        return reply(200, "Your resource is on its way. Check your inbox!");
       }
       if (body.action === "unsubscribe") {
         await (deps.unsubscribe || service.unsubscribe)(body.token, env);
@@ -55,6 +55,10 @@ function makeHandler(deps = {}) {
           )[0]
         : req.socket?.remoteAddress || "local";
       await (deps.subscribe || service.subscribe)(body, ip, env);
+      if (body.resource === "obedience-list")
+        return reply(200, "Your Obedience To-Do List is on its way! Check your inbox and spam folder for an email from Ashley.");
+      if (body.resource === "clarity-quiz")
+        return reply(200, "Your quiz is on its way! Check your inbox and spam folder for an email from Ashley.");
       return reply(200, "Check your inbox to confirm your email.");
     } catch (e) {
       if (e.status === 429) res.setHeader("Retry-After", "3600");

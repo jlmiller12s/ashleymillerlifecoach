@@ -1,0 +1,106 @@
+.vv {
+  --wine: #67152b;
+  --berry: #8c2542;
+  --line: #67283b33;
+  --paper: #fffaf6;
+  background: var(--paper);
+  color: var(--wine);
+  font: 16px/1.6 "Sen", system-ui, sans-serif;
+}
+.vv [hidden], .vv-status:empty, .vv-feedback:empty {display:none!important}
+.vv h1, .vv h2, .vv h3, .vv p {margin:0; color:inherit}
+.vv h1, .vv h2, .vv h3 {font:normal 42px/1.08 Georgia, "Times New Roman", serif; letter-spacing:-.045em}
+.vv button {cursor:pointer; background:none; border:none; color:inherit; padding:0}
+.vv :focus-visible {outline:3px solid #be536d; outline-offset:4px}
+.vv-width {width:min(1120px, 88%); margin-inline:auto}
+.vv-hero {
+  background:linear-gradient(110deg,#f5d5cb 0%, #fbe7de 40%, #fcf2eb 95%);
+  border-bottom:1px solid var(--line);
+}
+.vv-split {display:grid; grid-template-columns: .93fr 1.07fr; align-items:center; gap:6%; padding-block:clamp(54px,5.1vw,80px)}
+.vv-art {position:relative; isolation:isolate}
+.vv-art img {
+  width:79%; height:auto; display:block; position:relative;
+  box-shadow:0 20px 34px -12px #3a051d54, 2px 3px 7px #420c2626;
+}
+.vv-art::before {
+  content:""; position:absolute; width:76%; aspect-ratio:1; top:50%; right:0;
+  transform:translateY(-50%); border-radius:50%;
+  background:
+    repeating-radial-gradient(circle closest-side,transparent 0 1px, #ffefe928 1.4px, #0003 2px, transparent 2.5px),
+    conic-gradient(from 15deg,#211b1b, #544745 28deg, #191617 55deg, #050405 82deg, #161214 104deg, #594948 132deg, #171314 160deg, #211b1b);
+  border:4px solid #211b1b; box-shadow:0 13px 20px -6px #42162257;
+}
+.vv .vv-label {text-transform:uppercase; font:700 11px/1.5 "Sen",system-ui,sans-serif; letter-spacing:.17em; color:var(--berry)}
+.vv-host {display:flex; gap:14px; align-items:center}
+.vv-host::before {content:""; width:38px; height:1px; background:currentColor}
+.vv h1 {font-size:clamp(42px,4.65vw,65px); margin:13px 0 17px; letter-spacing:-.055em}
+.vv em {font-weight:400}
+.vv .vv-intro {font-size:clamp(16px,1.22vw,18px); line-height:1.65; color:#51343a; max-width:53ch}
+.vv-player {display:flex; align-items:center; gap:19px; padding-block:20px 16px; border-block:1px solid var(--line); margin-top:25px}
+.vv .vv-play {display:grid; place-items:center; flex:0 0 54px; height:54px; background:var(--wine); color:white; border-radius:50%}
+.vv .vv-play:hover, .vv .vv-listen:hover {background:#94324c}
+.vv-track {flex:1; min-width:0}
+.vv-track .vv-label {font-size:10px; letter-spacing:.15em}
+.vv-track h2 {font-size:clamp(20px,1.75vw,25px); letter-spacing:-.025em; margin-block:4px; overflow-wrap:anywhere}
+.vv-controls {display:flex; gap:16px; align-items:center; font-size:12px; font-variant-numeric:tabular-nums; white-space:nowrap}
+.vv .vv-controls input {
+  flex:1; width:100%; min-width:0; padding:0; margin:0; min-height:0; height:26px; cursor:pointer; border:0;
+  appearance:none; background:linear-gradient(to right, var(--wine) var(--progress), #dcb7b6 var(--progress)) center/100% 4px no-repeat;
+}
+.vv-controls input::-webkit-slider-thumb {appearance:none; width:11px; height:11px; border-radius:50%; background:var(--wine)}
+.vv-controls input::-moz-range-thumb {border:0; width:11px; height:11px; border-radius:50%; background:var(--wine)}
+.vv-links, .vv-links a, .vv .vv-copy-link {display:flex; align-items:center}
+.vv-links {margin-top:24px; flex-wrap:wrap}
+.vv-links a {min-height:44px; gap:8px; font-weight:700; font-size:14px; text-decoration:none; color:inherit}
+.vv .vv-listen {padding:0 22px; border-radius:30px; background:var(--wine); color:#fff; margin-right:26px}
+.vv-listen span {font:20px Arial}
+.vv-feed:hover {text-decoration:underline; text-underline-offset:4px}
+.vv .vv-copy-link {height:42px; width:40px; justify-content:center; border-radius:50%}
+.vv-copy-link:hover {background:#efd5cf}
+.vv-feedback, .vv .vv-status {display:block; font-size:14px; overflow-wrap:anywhere; margin-top:10px}
+.vv-watch {padding-block:54px 76px}
+.vv-watch h2 {font-size:clamp(34px,3.2vw,47px); margin-bottom:28px}
+.vv-watch h2 svg {vertical-align:baseline; margin-right:6px; width:.87em; height:.63em}
+.vv-videos {display:grid; grid-template-columns:repeat(2,1fr); gap:30px}
+.vv-playlist-links {display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:12px 28px; margin-top:24px; font-size:15px; font-weight:700}
+.vv-playlist-links a {color:inherit; text-underline-offset:4px; padding-block:10px}
+.vv .vv-more {border:1px solid var(--wine); padding:10px 20px; font:inherit; border-radius:24px}
+.vv .vv-more:hover {color:white; background:var(--wine)}
+.vv-video {position:relative; overflow:hidden; border-radius:10px; background:var(--wine); color:white}
+.vv-video img, .vv-video iframe {display:block; border:0; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover}
+.vv-caption {
+  position:absolute; inset:0; display:flex; align-items:end; justify-content:space-between; padding:5%;
+  background:linear-gradient(0deg,#24070ef2 0%, #2e07114d 29%, transparent 50%);
+}
+.vv-caption h3 {font-size:clamp(28px,2.6vw,38px); letter-spacing:-.025em}
+.vv-caption .vv-label {color:#fff; font-size:10px; letter-spacing:.13em; padding-bottom:6px}
+@media(max-width:900px) {
+  .vv-split {grid-template-columns: 38% 1fr; gap:5%}
+  .vv-width {width:92%}
+  .vv-art img {width:89%}
+  .vv-art::before {width:85%}
+  .vv .vv-listen {margin-right:14px; padding-inline:16px}
+  .vv-videos {gap:18px}
+}
+@media(max-width:740px) {
+  .vv-width {width:min(89%,510px)}
+  .vv-split {grid-template-columns:100%; gap:36px; padding-block:38px 35px}
+  .vv-art {width:min(88%,320px); margin:auto}
+  .vv-art img {width:79%}
+  .vv-art::before {width:74%}
+  .vv-host {font-size:10px; justify-content:center}
+  .vv-host::before,.vv-host::after {content:""; width:18px; height:1px; background:currentColor}
+  .vv h1 {text-align:center; font-size:clamp(34px,10.4vw,54px); margin-block:10px 12px}
+  .vv .vv-intro {font-size:15px; text-align:center}
+  .vv-player {gap:13px; margin-top:19px; padding-block:16px 12px}
+  .vv .vv-play {flex-basis:46px; height:46px}
+  .vv-links {justify-content:center; margin-top:20px}
+  .vv-links a {font-size:13px; gap:6px}
+  .vv .vv-listen {padding-inline:13px; margin-right:12px}
+  .vv .vv-copy-link {width:32px}
+  .vv-watch {padding-block:36px 50px}
+  .vv-watch h2 {font-size:clamp(27px,8.2vw,36px); margin-bottom:22px}
+  .vv-videos {grid-template-columns:1fr}
+  .vv-caption .vv-label {font-size:9px}
+}

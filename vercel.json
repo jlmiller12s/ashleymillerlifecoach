@@ -65,7 +65,12 @@
     }
   ],
   "functions": {
+    "api/newsletter.js": {
+      "includeFiles": "content/editions/*.json",
+      "maxDuration": 60
+    },
     "api/freebies.js": {
+      "includeFiles": "content/editions/*.json",
       "maxDuration": 60
     }
   }

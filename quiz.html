@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What's Keeping Me Stuck? | Ashley Miller</title>
+<meta name="description" content="Take Ashley Miller's free 5-minute clarity quiz to uncover what's holding you back and find your next faith-centered step.">
+<meta property="og:image" content="https://www.ashleymillerlifecoach.com/media/clarity-cover.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F6F1F1;color:black;font:17px/1.55 Arial,sans-serif}
+main{max-width:1020px;margin:auto;min-height:100svh;display:grid;grid-template-columns:38% 1fr;align-items:center;gap:9%;padding:48px 32px}
+img{width:100%;height:auto;box-shadow:0 18px 36px #56071726,3px 4px white,4px 5px #56071744}
+header{color:#7B0D2D;font-size:12px;font-weight:bold;letter-spacing:.16em;text-transform:uppercase}
+h1{font:normal clamp(46px,5.5vw,70px)/1 Georgia,serif;letter-spacing:-.045em;color:#560717;margin:18px 0}
+p{margin:0 0 20px}
+label{display:block;color:#7B0D2D;font-weight:bold;font-size:15px;margin:10px 0 4px}
+input,button{width:100%;font:inherit;padding:10px 16px;border:1px solid #7B0D2D80;border-radius:7px;background:#fff}
+button{background:#F3D5CD;color:#F6F1F1;margin-top:20px;font-weight:bold;font-size:20px;border-radius:40px;text-shadow:0 1px 2px #560717,0 0 3px #560717,0 0 5px #560717;cursor:pointer}
+button:disabled{cursor:wait}
+:focus-visible{outline:3px solid #7B0D2D;outline-offset:3px}
+small{display:block;margin-top:12px;font-size:13px;text-align:center}
+a,[role=status]{color:#7B0D2D}
+[role=status]:not(:empty){margin-top:15px;font-weight:bold}
+@media(max-width:720px){
+main{display:block;padding:32px 22px;max-width:540px}
+img{float:right;width:21%;margin:0 0 12px 15px}
+header{font-size:10px;letter-spacing:.1em}
+h1{font-size:clamp(35px,9vw,46px);margin:14px 0}
+p{clear:both;font-size:16px}
+}
+</style>
+</head>
+<body>
+<main>
+<img src="/media/clarity-cover.png" width="810" height="1013" alt="What's Keeping Me Stuck? A Christian woman's clarity quiz">
+<section>
+<header>Ashley Miller &nbsp; / &nbsp; Christian Life Coach</header>
+<h1>What's Keeping Me Stuck?</h1>
+<p>You've prayed, you've believed, and you know there's more to your life. So what's keeping you stuck? Take this free 5-minute clarity quiz to uncover what's holding you back and discover practical, faith-centered steps to move forward with clarity, confidence and courage.</p>
+<form method="post" action="/api/freebies">
+<label for="name">Name</label>
+<input id="name" name="firstName" autocomplete="name" maxlength="80" required pattern=".*\S.*">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" autocomplete="email" maxlength="254" required>
+<input hidden name="website" autocomplete="off">
+<button>Send Me the Quiz</button>
+<small>I'll email you a link to the free PDF. <a href="/privacy">Privacy policy</a></small>
+</form>
+<div role="status"></div>
+</section>
+</main>
+<script>
+const form = document.querySelector('form');
+const statusBox = document.querySelector('[role=status]');
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  const button = form.querySelector('button');
+  button.disabled = true;
+  statusBox.textContent = 'Sending your quiz…';
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({...Object.fromEntries(new FormData(form)), resource:'clarity-quiz', consent:true, source:'quiz'})
+    });
+    const result = await response.json();
+    if (response.ok) form.hidden = true;
+    statusBox.textContent = result.message;
+  } catch {
+    statusBox.textContent = 'We couldn’t reach the server. Please try again.';
+  } finally {
+    button.disabled = false;
+  }
+});
+</script>
+</body>
+</html>

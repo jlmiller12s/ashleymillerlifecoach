@@ -1,0 +1,33 @@
+<section id="signup" aria-labelledby="ve-title">
+ <div class="ve-layout">
+  <div class="ve-art">
+   <img src="/media/editorial/ashley-story-960.webp" srcset="/media/editorial/ashley-story-480.webp 480w, /media/editorial/ashley-story-960.webp 960w" sizes="(max-width:800px) 134px, 800px" fetchpriority="high" alt="Ashley Miller smiling at her desk">
+   SEAL
+  </div>
+  <div class="letter">
+   <div class="ve-kicker">A weekly letter from Ashley</div>
+   <h1 id="ve-title">The Visionary <em>Edit</em></h1>
+   <div id="join">
+    <p class="tagline">Your dreams deserve more than someday.</p>
+    <p class="ve-intro">A weekly note for the Christian woman who's ready to stop waiting on her own life. Every Tuesday, receive biblical wisdom, practical strategies, intentional action steps, podcast updates, and first access to upcoming experiences.</p>
+    <form id="ve-form" action="/api/newsletter" method="post" aria-label="The Visionary Edit signup">
+     <div class="fields">
+      <label>First name<input type="text" name="firstName" autocomplete="given-name" id="first" maxlength="100" required pattern=".*\S.*" title="Enter your first name" placeholder="First name"></label>
+      <label>Email address<input type="email" name="email" autocomplete="email" id="email" maxlength="254" required placeholder="you@example.com" pattern=".+@.+\..+" title="Enter a complete email address"></label>
+     </div>
+     <label class="consent"><input type="checkbox" name="consent" id="consent" required><span>Yes, email me <strong>The Visionary Edit</strong> every Tuesday. I can unsubscribe anytime.</span></label>
+     <label hidden>Leave blank<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+     <button type="submit">Count Me In! <svg width="24" height="18" viewBox="0 0 24 18" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h19m-7-7 7 7-7 7"/></svg></button>
+     <p id="ve-status" role="status"></p>
+     <a hidden id="ve-help" href="mailto:ashleymillerlifecoach@gmail.com">Contact Ashley</a>
+     <noscript>Please enable JavaScript to sign up.</noscript>
+    </form>
+    <a class="privacy" href="/privacy" target="_blank" rel="noopener">Privacy Policy</a>
+   </div>
+   <div id="thanks" hidden role="status">
+    <h2 tabindex="-1">You're in, Sis!</h2>
+    <p>Check your inbox and get ready to dream fiercely, execute faithfully, and trust God fearlessly.</p>
+   </div>
+  </div>
+ </div>
+</section>
